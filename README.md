@@ -64,23 +64,6 @@ The simulated attack chain follows a Red Team workflow:
 - Resource-Based Constrained Delegation
 - Privilege escalation in a Windows domain
 
-## Results
-
-The project successfully demonstrates a complete attack path from an external-facing vulnerable web service to privilege escalation inside an Active Directory domain. It shows that a single weak public service, when combined with poor internal access control and AD misconfiguration, can become a path to domain-level compromise.
-
-## Limitations
-
-The lab is intentionally simplified for academic purposes. It does not fully include enterprise-grade defensive systems such as EDR, SIEM, advanced logging, or full Windows hardening policies. Some advanced Active Directory attack techniques, such as Golden Ticket, DCShadow, and long-term persistence, are outside the project scope.
-
-## Future Improvements
-
-Possible extensions include:
-
-- Adding Blue Team monitoring and detection scenarios.
-- Expanding the lab with more users, Organizational Units, and Group Policies.
-- Implementing stronger logging and Kerberos auditing.
-- Comparing attack success before and after Active Directory hardening.
-- Adding more advanced post-compromise and persistence scenarios.
 
 ## Disclaimer
 
